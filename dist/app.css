@@ -38,7 +38,7 @@ img{max-width:100%;display:block}
 .skip:focus{top:10px}
 #shell{min-height:100dvh;display:grid;grid-template-columns:226px minmax(0,1fr)}
 #sidebar{position:sticky;top:0;height:100dvh;display:flex;flex-direction:column;background:var(--surface);border-right:1px solid var(--line);padding:1.95rem 1rem 1.1rem;z-index:4}
-.brand{display:flex;align-items:center;gap:.72rem;padding:0 .45rem 1.95rem}
+.brand{display:flex;align-items:center;justify-content:flex-start;gap:.72rem;padding:0 .45rem 1.95rem;width:100%;min-height:0;border:0;background:transparent;border-radius:0;text-align:left;color:inherit;font-weight:inherit}
 .brand img{width:43px;height:43px;border-radius:12px}
 .brand strong{display:block;font-size:1.25rem;letter-spacing:-.05em;line-height:1.15}
 .brand small{font-size:.78rem}
@@ -241,3 +241,5 @@ dialog::backdrop{background:#14281fa3}
 @media(max-width:380px){.top-date .short-date{display:none}.top-date{min-width:0}.hero-actions button{padding-inline:.55rem}.card{padding-inline:.65rem}}
 .habits-heat{grid-template-columns:repeat(15,minmax(0,1fr));max-width:370px}
 .heat.due{border:1px solid var(--line)}
+/* PC 화면 글자 크기 0.9배 (기본 16px 기준 14.4px, 설정의 큰 글자·매우 큰 글자도 함께 0.9배) */
+@media(min-width:851px){:root{font-size:14.4px}:root[data-size=large]{font-size:16.2px}:root[data-size=extra]{font-size:18px}}
