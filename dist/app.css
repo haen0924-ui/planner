@@ -243,3 +243,10 @@ dialog::backdrop{background:#14281fa3}
 .heat.due{border:1px solid var(--line)}
 /* PC 화면 글자 크기 0.9배 (기본 16px 기준 14.4px, 설정의 큰 글자·매우 큰 글자도 함께 0.9배) */
 @media(min-width:851px){:root{font-size:14.4px}:root[data-size=large]{font-size:16.2px}:root[data-size=extra]{font-size:18px}}
+/* PC: 페이지 제목 0.7배, 홈의 대시보드 카드 제거 후 제목만 강조 */
+@media(min-width:851px){
+  h1,.hero h1{font-size:clamp(1.33rem,2.8vw,2rem)}
+  .hero{background:none;color:var(--ink);min-height:0;padding:0;border-radius:0;overflow:visible;display:block;margin-bottom:1.22rem}
+  .hero-art,.hero .eyebrow,.hero .hero-note,.hero-actions{display:none}
+  .hero h1{color:var(--accent-text);font-weight:800}
+}
