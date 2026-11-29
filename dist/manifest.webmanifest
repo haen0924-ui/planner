@@ -1,0 +1,17 @@
+{
+  "name": "하루결 · 나의 생활관리",
+  "short_name": "하루결",
+  "description": "일정, 가계부, 습관과 기록을 한곳에서",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "lang": "ko",
+  "background_color": "#f8f9f5",
+  "theme_color": "#1f493b",
+  "icons": [
+    {"src":"./assets/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"./assets/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+    {"src":"./assets/icon-maskable.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}

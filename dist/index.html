@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f8f9f5">
+  <meta name="description" content="일정, 할 일, 가계부, 습관을 연결하는 나의 생활관리 앱 하루결">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="하루결 · 나의 생활관리">
+  <meta property="og:description" content="일정부터 가계부, 습관과 기록까지 한곳에서 관리하세요.">
+  <meta property="og:image" content="https://harugyeol-personal-5560.playfulflint.chatgpt.site/assets/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <link rel="icon" type="image/png" href="./assets/icon-192.png">
+  <link rel="apple-touch-icon" href="./assets/icon-192.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./app.css">
+  <title>하루결 · 나의 생활관리</title>
+</head>
+<body>
+  <a class="skip" href="#main">본문으로 이동</a>
+  <div id="shell">
+    <aside id="sidebar" aria-label="주 메뉴"></aside>
+    <div class="workspace">
+      <header id="topbar"></header>
+      <main id="main" tabindex="-1"><p class="loading">하루결을 여는 중입니다.</p></main>
+    </div>
+  </div>
+  <nav id="bottom" aria-label="하단 메뉴"></nav>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <noscript>하루결을 사용하려면 브라우저에서 JavaScript를 사용하도록 설정해 주세요.</noscript>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
