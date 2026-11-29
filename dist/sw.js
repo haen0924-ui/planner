@@ -1,4 +1,4 @@
-const CACHE='harugyeol-shell-20261129-3';
+const CACHE='harugyeol-shell-20261129-4';
 const ASSETS=['./','./index.html','./app.css','./app.js','./core.js','./store.js','./cloud.js','./migrate.js','./cloud-config.js','./manifest.webmanifest','./assets/icon-192.png','./assets/icon-512.png','./assets/icon-maskable.png','./assets/share.png'];
 const names=new Set(ASSETS.map(path=>new URL(path,self.location).pathname));
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS))));
